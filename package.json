@@ -1,7 +1,7 @@
 {
   "type": "module",
   "name": "system-it",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "system utilities for files, folders, and os",
   "main": "index.js",
   "scripts": {
